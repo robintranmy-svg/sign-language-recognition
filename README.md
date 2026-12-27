@@ -86,6 +86,3 @@ are not included in this repository.
 - Landmark detection with MediaPipe Holistic.
 - Keypoint extraction and preparation of
   sequential data for model training.
-University of Economics – The University of Danang
-
-Academic team project – December 2024
